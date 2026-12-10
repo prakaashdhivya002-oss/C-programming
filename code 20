@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int amount, months;
+
+    printf("Enter total amount: ");
+    scanf("%d", &amount);
+
+    printf("Enter number of months: ");
+    scanf("%d", &months);
+
+    if (months > 0) {
+        printf("Monthly payment = %d\n", amount / months);
+        printf("Remaining amount = %d\n", amount % months);
+    }
+
+    return 0;
+}
