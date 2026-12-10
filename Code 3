@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+    int p1, q1, p2, q2, p3, q3;
+    int total;
+
+    printf("Enter product 1 price: ");
+    scanf("%d", &p1);
+    printf("Enter product 1 quantity: ");
+    scanf("%d", &q1);
+
+    printf("Enter product 2 price: ");
+    scanf("%d", &p2);
+    printf("Enter product 2 quantity: ");
+    scanf("%d", &q2);
+
+    printf("Enter product 3 price: ");
+    scanf("%d", &p3);
+    printf("Enter product 3 quantity: ");
+    scanf("%d", &q3);
+
+    total = (p1*q1) + (p2*q2) + (p3*q3);
+
+    printf("Total bill = %d\n", total);
+
+    return 0;
+}
