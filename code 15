@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main()
+{
+    int num;
+    int first, second, third;
+    int result;
+
+    printf("Enter a three-digit number: ");
+    scanf("%d", &num);
+
+    first = num / 100;
+    second = (num / 10) % 10;
+    third = num % 10;
+
+    result = (third * 100) + (second * 10) + first;
+
+    printf("After swapping = %d\n", result);
+
+    return 0;
+}
