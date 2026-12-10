@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main()
+{
+    int num;
+    int first, second, third;
+    int product;
+
+    printf("Enter a three-digit number: ");
+    scanf("%d", &num);
+
+    first = num / 100;
+    second = (num / 10) % 10;
+    third = num % 10;
+
+    product = first * second * third;
+
+    printf("Product of digits = %d\n", product);
+
+    return 0;
+}
